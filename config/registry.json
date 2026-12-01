@@ -1,0 +1,1670 @@
+{
+  "sources": {
+    "hf": {
+      "publisher": "Repository authors and Hugging Face Hub",
+      "host": "Hugging Face",
+      "entry": "https://huggingface.co/docs/hub/api",
+      "scope": "17 pinned repository details and selected author files; no model weights",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "modelscope": {
+      "publisher": "Qwen and ModelScope",
+      "host": "ModelScope",
+      "entry": "https://modelscope.cn/models/Qwen/Qwen3-8B",
+      "scope": "Qwen3-8B repository detail and moving README mirror",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "modelsdev": {
+      "publisher": "models.dev maintainers",
+      "host": "models.dev",
+      "entry": "https://models.dev/",
+      "scope": "all entries returned by the model catalog with type=all",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "openrouter": {
+      "publisher": "OpenRouter",
+      "host": "OpenRouter",
+      "entry": "https://openrouter.ai/docs/api/api-reference/models/get-models",
+      "scope": "first 50 service routes of the public catalog",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "vercel": {
+      "publisher": "Vercel AI Gateway",
+      "host": "Vercel",
+      "entry": "https://ai-gateway.vercel.sh/v1/models",
+      "scope": "routes in the public response at the observation time",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "qwen": {
+      "publisher": "Qwen team",
+      "host": "GitHub Pages",
+      "entry": "https://qwenlm.github.io/blog/qwen3/",
+      "scope": "reviewed cells of the Qwen3 release table",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "openai": {
+      "publisher": "OpenAI",
+      "host": "OpenAI",
+      "entry": "https://openai.com/index/gpt-4-1/",
+      "scope": "reviewed GPT-4.1 launch statements and an anonymous catalog access probe",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "google": {
+      "publisher": "Google",
+      "host": "Google AI",
+      "entry": "https://ai.google.dev/api/models",
+      "scope": "Gemini catalog registered for credentialed discovery",
+      "access": "API key needed; not requested in the anonymous sample",
+      "retention": "local_original_factual_export"
+    },
+    "cohere": {
+      "publisher": "Cohere",
+      "host": "Cohere",
+      "entry": "https://docs.cohere.com/docs/cohere-embed",
+      "scope": "Fixed vector dimensions and input limits for two named Embed v3 models in the author table.",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    },
+    "google-docs": {
+      "publisher": "Google",
+      "host": "Google AI Studio",
+      "entry": "https://aistudio.google.com/docs/models.md",
+      "scope": "Two explicitly named API model codes in the public model index.",
+      "access": "public, anonymous GET",
+      "retention": "local_original_factual_export"
+    }
+  },
+  "targets": [
+    {
+      "id": "hf-qwen-qwen3-8b",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/Qwen/Qwen3-8B/revision/b968826d9c46dd6066d109eabc6255188de91218",
+      "profile": "hf_detail",
+      "required": true,
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "guards": {
+        "/id": "Qwen/Qwen3-8B",
+        "/sha": "b968826d9c46dd6066d109eabc6255188de91218"
+      }
+    },
+    {
+      "id": "hf-deepseek-ai-deepseek-v3.2",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V3.2/revision/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "profile": "hf_detail",
+      "required": true,
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "guards": {
+        "/id": "deepseek-ai/DeepSeek-V3.2",
+        "/sha": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6"
+      }
+    },
+    {
+      "id": "hf-baai-bge-m3",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/BAAI/bge-m3/revision/5617a9f61b028005a4858fdac845db406aefb181",
+      "profile": "hf_detail",
+      "required": true,
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "guards": {
+        "/id": "BAAI/bge-m3",
+        "/sha": "5617a9f61b028005a4858fdac845db406aefb181"
+      }
+    },
+    {
+      "id": "hf-baai-bge-reranker-v2-m3",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3/revision/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "guards": {
+        "/id": "BAAI/bge-reranker-v2-m3",
+        "/sha": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e"
+      }
+    },
+    {
+      "id": "hf-google-siglip2-base-patch16-224",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/google/siglip2-base-patch16-224/revision/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+      "guards": {
+        "/id": "google/siglip2-base-patch16-224",
+        "/sha": "75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2"
+      }
+    },
+    {
+      "id": "hf-microsoft-florence-2-base",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/microsoft/Florence-2-base/revision/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "guards": {
+        "/id": "microsoft/Florence-2-base",
+        "/sha": "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
+      }
+    },
+    {
+      "id": "hf-facebook-sam2.1-hiera-base-plus",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/facebook/sam2.1-hiera-base-plus/revision/b7320756a13354e7530a63935656d35b2f91a290",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "b7320756a13354e7530a63935656d35b2f91a290",
+      "guards": {
+        "/id": "facebook/sam2.1-hiera-base-plus",
+        "/sha": "b7320756a13354e7530a63935656d35b2f91a290"
+      }
+    },
+    {
+      "id": "hf-black-forest-labs-flux.1-schnell",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-schnell/revision/169573f54945f633efbe126a40a5676b4228363c",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "169573f54945f633efbe126a40a5676b4228363c",
+      "guards": {
+        "/id": "black-forest-labs/FLUX.1-schnell",
+        "/sha": "169573f54945f633efbe126a40a5676b4228363c"
+      }
+    },
+    {
+      "id": "hf-wan-ai-wan2.1-t2v-1.3b",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B/revision/37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "guards": {
+        "/id": "Wan-AI/Wan2.1-T2V-1.3B",
+        "/sha": "37ec512624d61f7aa208f7ea8140a131f93afc9a"
+      }
+    },
+    {
+      "id": "hf-openai-whisper-large-v3",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/openai/whisper-large-v3/revision/06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "guards": {
+        "/id": "openai/whisper-large-v3",
+        "/sha": "06f233fe06e710322aca913c1bc4249a0d71fce1"
+      }
+    },
+    {
+      "id": "hf-facebook-musicgen-small",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/facebook/musicgen-small/revision/4c8334b02c6ec4e8664a91979669a501ec497792",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "4c8334b02c6ec4e8664a91979669a501ec497792",
+      "guards": {
+        "/id": "facebook/musicgen-small",
+        "/sha": "4c8334b02c6ec4e8664a91979669a501ec497792"
+      }
+    },
+    {
+      "id": "hf-stabilityai-stable-audio-open-1.0",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/stabilityai/stable-audio-open-1.0/revision/f21265c1e2710b3bd2386596943f0007f55f802e",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "f21265c1e2710b3bd2386596943f0007f55f802e",
+      "guards": {
+        "/id": "stabilityai/stable-audio-open-1.0",
+        "/sha": "f21265c1e2710b3bd2386596943f0007f55f802e"
+      }
+    },
+    {
+      "id": "hf-physical-intelligence-fast",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/physical-intelligence/fast/revision/ec4d7aa71691cac0b8bed6942be45684db2110f4",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "ec4d7aa71691cac0b8bed6942be45684db2110f4",
+      "guards": {
+        "/id": "physical-intelligence/fast",
+        "/sha": "ec4d7aa71691cac0b8bed6942be45684db2110f4"
+      }
+    },
+    {
+      "id": "hf-amazon-chronos-2",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/amazon/chronos-2/revision/29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "guards": {
+        "/id": "amazon/chronos-2",
+        "/sha": "29ec3766d36d6f73f0696f85560a422f50e8498c"
+      }
+    },
+    {
+      "id": "hf-openvla-openvla-7b",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/openvla/openvla-7b/revision/47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+      "guards": {
+        "/id": "openvla/openvla-7b",
+        "/sha": "47a0ec7fc4ec123775a391911046cf33cf9ed83f"
+      }
+    },
+    {
+      "id": "hf-paddlepaddle-paddleocr-vl",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL/revision/dae2996584399c9fb7eabfeecf8acd2c7cae95b7",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "dae2996584399c9fb7eabfeecf8acd2c7cae95b7",
+      "guards": {
+        "/id": "PaddlePaddle/PaddleOCR-VL",
+        "/sha": "dae2996584399c9fb7eabfeecf8acd2c7cae95b7"
+      }
+    },
+    {
+      "id": "hf-ibm-nasa-geospatial-prithvi-eo-2.0-300m",
+      "source": "hf",
+      "url": "https://huggingface.co/api/models/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/revision/9eb1b1102806593963daa333bcc491b1c6f8562f",
+      "profile": "hf_detail",
+      "required": false,
+      "revision": "9eb1b1102806593963daa333bcc491b1c6f8562f",
+      "guards": {
+        "/id": "ibm-nasa-geospatial/Prithvi-EO-2.0-300M",
+        "/sha": "9eb1b1102806593963daa333bcc491b1c6f8562f"
+      }
+    },
+    {
+      "id": "qwen-config",
+      "source": "hf",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/config.json",
+      "profile": "model_config",
+      "required": true,
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "guards": {
+        "/model_type": "qwen3"
+      }
+    },
+    {
+      "id": "qwen-generation",
+      "source": "hf",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/generation_config.json",
+      "profile": "generation_config",
+      "required": true,
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "subject": "artifact:hf/Qwen/Qwen3-8B/generation_config.json"
+    },
+    {
+      "id": "deepseek-config",
+      "source": "hf",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/raw/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/config.json",
+      "profile": "model_config",
+      "required": true,
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "subject": "model:hf/deepseek-ai/DeepSeek-V3.2",
+      "guards": {
+        "/model_type": "deepseek_v32"
+      }
+    },
+    {
+      "id": "deepseek-generation",
+      "source": "hf",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/raw/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/generation_config.json",
+      "profile": "generation_config",
+      "required": true,
+      "revision": "a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "subject": "artifact:hf/deepseek-ai/DeepSeek-V3.2/generation_config.json"
+    },
+    {
+      "id": "qwen-weight-index",
+      "source": "hf",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/model.safetensors.index.json",
+      "profile": "shard_index",
+      "required": true,
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "subject": "artifact:hf/Qwen/Qwen3-8B/weights"
+    },
+    {
+      "id": "prithvi-processor",
+      "source": "hf",
+      "url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/raw/9eb1b1102806593963daa333bcc491b1c6f8562f/config.json",
+      "profile": "prithvi_config",
+      "required": false,
+      "revision": "9eb1b1102806593963daa333bcc491b1c6f8562f",
+      "subject": "artifact:hf/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/config.json"
+    },
+    {
+      "id": "whisper-processor",
+      "source": "hf",
+      "url": "https://huggingface.co/openai/whisper-large-v3/raw/06f233fe06e710322aca913c1bc4249a0d71fce1/preprocessor_config.json",
+      "profile": "audio_processor",
+      "required": false,
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "subject": "artifact:hf/openai/whisper-large-v3/preprocessor_config.json"
+    },
+    {
+      "id": "fast-processor",
+      "source": "hf",
+      "url": "https://huggingface.co/physical-intelligence/fast/raw/ec4d7aa71691cac0b8bed6942be45684db2110f4/processor_config.json",
+      "profile": "action_processor",
+      "required": false,
+      "revision": "ec4d7aa71691cac0b8bed6942be45684db2110f4",
+      "subject": "artifact:hf/physical-intelligence/fast/processor_config.json"
+    },
+    {
+      "id": "qwen-card",
+      "source": "hf",
+      "url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/README.md",
+      "profile": "markdown",
+      "required": true,
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "heading": "# Qwen3-8B"
+    },
+    {
+      "id": "qwen-card-mirror",
+      "source": "modelscope",
+      "url": "https://www.modelscope.cn/models/Qwen/Qwen3-8B/resolve/master/README.md",
+      "profile": "markdown",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "revision": "master",
+      "heading": "# Qwen3-8B"
+    },
+    {
+      "id": "qwen-modelscope",
+      "source": "modelscope",
+      "url": "https://modelscope.cn/api/v1/models/Qwen/Qwen3-8B",
+      "profile": "modelscope_detail",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "guards": {
+        "/Data/Path": "Qwen",
+        "/Data/Name": "Qwen3-8B",
+        "/Data/Id": 466214
+      }
+    },
+    {
+      "id": "modelsdev-catalog",
+      "source": "modelsdev",
+      "url": "https://models.dev/models.json?type=all",
+      "profile": "modelsdev",
+      "required": true
+    },
+    {
+      "id": "openrouter-page",
+      "source": "openrouter",
+      "url": "https://openrouter.ai/api/v1/models?limit=50",
+      "profile": "openrouter"
+    },
+    {
+      "id": "vercel-catalog",
+      "source": "vercel",
+      "url": "https://ai-gateway.vercel.sh/v1/models",
+      "profile": "vercel"
+    },
+    {
+      "id": "qwen-launch",
+      "source": "qwen",
+      "url": "https://qwenlm.github.io/blog/qwen3/",
+      "profile": "html",
+      "required": true
+    },
+    {
+      "id": "openai-launch",
+      "source": "openai",
+      "url": "https://openai.com/index/gpt-4-1/",
+      "profile": "html"
+    },
+    {
+      "id": "openai-api-probe",
+      "source": "openai",
+      "url": "https://api.openai.com/v1/models",
+      "profile": "openai_models"
+    },
+    {
+      "id": "google-api-planned",
+      "source": "google",
+      "url": "https://generativelanguage.googleapis.com/v1beta/models",
+      "profile": "google_models",
+      "enabled": false
+    },
+    {
+      "id": "cohere-embed-catalog",
+      "source": "cohere",
+      "url": "https://docs.cohere.com/docs/cohere-embed",
+      "profile": "html",
+      "required": true
+    },
+    {
+      "id": "google-public-catalog",
+      "source": "google-docs",
+      "url": "https://aistudio.google.com/docs/models.md",
+      "profile": "markdown",
+      "required": false
+    }
+  ],
+  "profiles": {
+    "hf_detail": {
+      "layout": "one",
+      "namespace": "model:hf",
+      "subject_kind": "model",
+      "id_path": "/id",
+      "rules": [
+        {
+          "path": "/pipeline_tag",
+          "field": "catalog_task",
+          "aliases": {
+            "text-generation": "text-generation",
+            "sentence-similarity": "sentence-similarity",
+            "text-classification": "text-classification",
+            "zero-shot-image-classification": "zero-shot-image-classification",
+            "image-text-to-text": "image-text-to-text",
+            "mask-generation": "mask-generation",
+            "text-to-image": "text-to-image",
+            "text-to-video": "text-to-video",
+            "automatic-speech-recognition": "automatic-speech-recognition",
+            "text-to-audio": "text-to-audio",
+            "robotics": "robotics",
+            "time-series-forecasting": "time-series-forecasting"
+          }
+        },
+        {
+          "path": "/library_name",
+          "field": "repository_library"
+        },
+        {
+          "path": "/cardData/license",
+          "field": "artifact_license_label"
+        },
+        {
+          "path": "/safetensors/total",
+          "field": "hub_parameter_count"
+        }
+      ],
+      "links": [
+        {
+          "path": "/cardData/base_model",
+          "relation": "base_model",
+          "namespace": "model:hf",
+          "kind": "model"
+        }
+      ]
+    },
+    "modelsdev": {
+      "layout": "map",
+      "namespace": "model:modelsdev",
+      "subject_kind": "model",
+      "id_path": "/id",
+      "label_path": "/name",
+      "rules": [
+        {
+          "path": "/name",
+          "field": "catalog_name"
+        },
+        {
+          "path": "/limit/context",
+          "field": "advertised_context_tokens",
+          "protected_parent_keys": [
+            "context",
+            "input",
+            "output"
+          ]
+        },
+        {
+          "path": "/limit/output",
+          "field": "service_output_tokens",
+          "protected_parent_keys": [
+            "context",
+            "input",
+            "output"
+          ]
+        },
+        {
+          "path": "/temperature",
+          "field": "temperature_supported"
+        },
+        {
+          "path": "/release_date",
+          "field": "release_date_label"
+        },
+        {
+          "path": "/knowledge",
+          "field": "knowledge_cutoff_label"
+        },
+        {
+          "path": "/modalities/input",
+          "field": "input_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding",
+            "pdf": "pdf"
+          }
+        },
+        {
+          "path": "/modalities/output",
+          "field": "output_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding"
+          }
+        },
+        {
+          "path": "/limit/input",
+          "field": "max_input_tokens",
+          "protected_parent_keys": [
+            "context",
+            "input",
+            "output"
+          ]
+        }
+      ]
+    },
+    "openrouter": {
+      "layout": "list",
+      "root": "/data",
+      "namespace": "service:openrouter",
+      "subject_kind": "service",
+      "id_path": "/id",
+      "label_path": "/name",
+      "rules": [
+        {
+          "path": "/name",
+          "field": "catalog_name"
+        },
+        {
+          "path": "/context_length",
+          "field": "advertised_context_tokens"
+        },
+        {
+          "path": "/top_provider/max_completion_tokens",
+          "field": "service_output_tokens",
+          "condition": "top_provider",
+          "protected_parent_keys": [
+            "context_length",
+            "max_completion_tokens",
+            "is_moderated"
+          ]
+        },
+        {
+          "path": "/knowledge_cutoff",
+          "field": "knowledge_cutoff_label"
+        },
+        {
+          "path": "/architecture/input_modalities",
+          "field": "input_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding"
+          }
+        },
+        {
+          "path": "/architecture/output_modalities",
+          "field": "output_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding"
+          }
+        }
+      ],
+      "links": [
+        {
+          "path": "/hugging_face_id",
+          "relation": "provider_repository_reference",
+          "namespace": "model:hf",
+          "kind": "model"
+        }
+      ]
+    },
+    "vercel": {
+      "layout": "list",
+      "root": "/data",
+      "namespace": "service:vercel",
+      "subject_kind": "service",
+      "id_path": "/id",
+      "label_path": "/name",
+      "rules": [
+        {
+          "path": "/name",
+          "field": "catalog_name"
+        },
+        {
+          "path": "/context_window",
+          "field": "advertised_context_tokens"
+        },
+        {
+          "path": "/max_tokens",
+          "field": "service_output_tokens"
+        },
+        {
+          "path": "/temperature",
+          "field": "temperature_supported"
+        },
+        {
+          "path": "/knowledge",
+          "field": "knowledge_cutoff_label"
+        },
+        {
+          "path": "/modalities/input",
+          "field": "input_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding",
+            "pdf": "pdf"
+          }
+        },
+        {
+          "path": "/modalities/output",
+          "field": "output_modality",
+          "aliases": {
+            "text": "text",
+            "image": "image",
+            "audio": "audio",
+            "video": "video",
+            "file": "file",
+            "embedding": "embedding"
+          }
+        }
+      ]
+    },
+    "modelscope_detail": {
+      "layout": "one",
+      "root": "/Data",
+      "rules": [
+        {
+          "path": "/Name",
+          "field": "catalog_name"
+        }
+      ],
+      "id_path": "/Id",
+      "label_path": "/Name",
+      "namespace": "repository:modelscope",
+      "subject_kind": "model"
+    },
+    "model_config": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/num_hidden_layers",
+          "field": "layer_count"
+        },
+        {
+          "path": "/max_position_embeddings",
+          "field": "config_position_limit"
+        }
+      ]
+    },
+    "generation_config": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/temperature",
+          "field": "generation_temperature"
+        },
+        {
+          "path": "/top_p",
+          "field": "generation_top_p"
+        }
+      ]
+    },
+    "shard_index": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/metadata/total_size",
+          "field": "weight_bytes"
+        }
+      ],
+      "links": [
+        {
+          "path": "/weight_map",
+          "relation": "contains_shard",
+          "namespace": "file:qwen3-8b",
+          "kind": "artifact",
+          "object_values": true
+        }
+      ]
+    },
+    "prithvi_config": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/pretrained_cfg/bands",
+          "field": "input_bands",
+          "aliases": {
+            "B02": "B02",
+            "B03": "B03",
+            "B04": "B04",
+            "B05": "B05",
+            "B06": "B06",
+            "B07": "B07"
+          }
+        },
+        {
+          "path": "/pretrained_cfg/embed_dim",
+          "field": "encoder_width"
+        }
+      ]
+    },
+    "audio_processor": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/sampling_rate",
+          "field": "sampling_rate_hz"
+        }
+      ]
+    },
+    "action_processor": {
+      "layout": "one",
+      "rules": [
+        {
+          "path": "/vocab_size",
+          "field": "action_vocab_size"
+        },
+        {
+          "path": "/action_dim",
+          "field": "action_dimension"
+        }
+      ]
+    },
+    "html": {
+      "layout": "html"
+    },
+    "markdown": {
+      "layout": "markdown"
+    },
+    "openai_models": {
+      "layout": "list",
+      "root": "/data",
+      "namespace": "model:openai",
+      "subject_kind": "model",
+      "id_path": "/id"
+    },
+    "google_models": {
+      "layout": "list",
+      "root": "/models",
+      "namespace": "model:google",
+      "subject_kind": "model",
+      "id_path": "/name"
+    }
+  },
+  "fields": {
+    "catalog_name": {
+      "kind": "text",
+      "definition": "Name printed by the publishing catalog.",
+      "scope": "Model or service as identified by that catalog.",
+      "basis": "Display names can differ across catalogs and never establish identity."
+    },
+    "catalog_task": {
+      "kind": "term",
+      "definition": "Primary task label assigned in a repository listing.",
+      "scope": "Repository model entry.",
+      "basis": "A retrieval reranker can carry text-classification; this records the catalog label only.",
+      "scheme": "task"
+    },
+    "repository_library": {
+      "kind": "text",
+      "definition": "Software library named by the hosting platform.",
+      "scope": "Repository listing.",
+      "basis": "A library name is neither a task nor a model architecture."
+    },
+    "artifact_license_label": {
+      "kind": "text",
+      "definition": "License label declared in the repository metadata.",
+      "scope": "Repository release.",
+      "basis": "An upstream other label can refer to named custom terms; no license equivalence inferred."
+    },
+    "hub_parameter_count": {
+      "kind": "integer",
+      "definition": "Parameter count reported in Hub safetensors statistics.",
+      "scope": "Specific hosted repository revision.",
+      "basis": "Distinct from activated parameters and from weight-file byte size.",
+      "unit": "parameters"
+    },
+    "input_modality": {
+      "kind": "set",
+      "definition": "Input media or representation types explicitly listed.",
+      "scope": "Subject and direction recorded by its catalog.",
+      "basis": "OpenRouter, Vercel and models.dev each publish directional modality lists.",
+      "scheme": "modality"
+    },
+    "output_modality": {
+      "kind": "set",
+      "definition": "Output media or representation types explicitly listed.",
+      "scope": "Subject and direction recorded by its catalog.",
+      "basis": "Output lists cannot silently fill an absent input list.",
+      "scheme": "modality"
+    },
+    "advertised_context_tokens": {
+      "kind": "integer",
+      "definition": "Context size advertised by the catalog or service.",
+      "scope": "One catalog entry or service route.",
+      "basis": "Gateway limits may differ from author native or extended context.",
+      "unit": "tokens"
+    },
+    "service_output_tokens": {
+      "kind": "integer",
+      "definition": "Advertised maximum output tokens.",
+      "scope": "Catalog entry or named service route.",
+      "basis": "Separate from the total input plus output context.",
+      "unit": "tokens"
+    },
+    "temperature_supported": {
+      "kind": "boolean",
+      "definition": "Catalog reports support for the temperature parameter.",
+      "scope": "Service or catalog entry.",
+      "basis": "A boolean capability is distinct from a checkpoint numeric default."
+    },
+    "release_date_label": {
+      "kind": "text",
+      "definition": "Release date string supplied by the catalog.",
+      "scope": "Model catalog entry.",
+      "basis": "Source precision preserved; catalog update time answers a different question."
+    },
+    "knowledge_cutoff_label": {
+      "kind": "text",
+      "definition": "Date or month supplied for the knowledge cutoff.",
+      "scope": "Named catalog entry.",
+      "basis": "Preserves published precision and explicit null."
+    },
+    "layer_count": {
+      "kind": "integer",
+      "definition": "Number of transformer layers.",
+      "scope": "Named model or checkpoint configuration.",
+      "basis": "Release table rows and config keys identify specific subjects.",
+      "unit": "layers"
+    },
+    "native_context_tokens": {
+      "kind": "integer",
+      "definition": "Author stated native context window.",
+      "scope": "Named model under its native settings.",
+      "basis": "Qwen explicitly distinguishes this value from the YaRN extended window.",
+      "unit": "tokens"
+    },
+    "extended_context_tokens": {
+      "kind": "integer",
+      "definition": "Author reported context under a stated extension method.",
+      "scope": "Named model with the stated condition.",
+      "basis": "Only valid under the recorded extension method.",
+      "unit": "tokens"
+    },
+    "launch_context_tokens": {
+      "kind": "integer",
+      "definition": "Context window reported for the model in its launch announcement.",
+      "scope": "Named model at the time of announcement.",
+      "basis": "Shared statement must explicitly identify its subjects.",
+      "unit": "tokens"
+    },
+    "launch_input_price": {
+      "kind": "text",
+      "definition": "Exact decimal amount quoted for ordinary input at launch.",
+      "scope": "Named model in the launch price table.",
+      "basis": "Input, cached input and output have distinct columns. Trailing precision is retained.",
+      "unit": "USD per million input tokens"
+    },
+    "config_position_limit": {
+      "kind": "integer",
+      "definition": "Position capacity in the checkpoint configuration.",
+      "scope": "Specific repository configuration.",
+      "basis": "May differ from the marketed or extended context window.",
+      "unit": "positions"
+    },
+    "generation_temperature": {
+      "kind": "number",
+      "definition": "Temperature in the generation configuration.",
+      "scope": "Specific generation configuration artifact.",
+      "basis": "Qwen and DeepSeek files carry numerical defaults, distinct from API support flags."
+    },
+    "generation_top_p": {
+      "kind": "number",
+      "definition": "Nucleus sampling threshold in the generation configuration.",
+      "scope": "Specific generation configuration artifact.",
+      "basis": "Both authors publish a configured default, not a permitted range."
+    },
+    "weight_bytes": {
+      "kind": "integer",
+      "definition": "Total size declared by the weight shard index.",
+      "scope": "Weight set artifact.",
+      "basis": "Weight bytes do not count parameters.",
+      "unit": "bytes"
+    },
+    "input_bands": {
+      "kind": "sequence",
+      "definition": "Spectral bands in the order required by the preprocessor.",
+      "scope": "Prithvi release configuration.",
+      "basis": "A missing band must never shift later channels.",
+      "scheme": "band"
+    },
+    "encoder_width": {
+      "kind": "integer",
+      "definition": "Encoder embedding width in the named component.",
+      "scope": "Prithvi encoder configuration.",
+      "basis": "Differs from the width of a retrieval vector.",
+      "unit": "features"
+    },
+    "sampling_rate_hz": {
+      "kind": "integer",
+      "definition": "Input sample rate required by the audio preprocessor.",
+      "scope": "Audio preprocessor artifact.",
+      "basis": "Input rate does not describe generated output audio.",
+      "unit": "Hz"
+    },
+    "action_vocab_size": {
+      "kind": "integer",
+      "definition": "Size of the action tokenizer vocabulary.",
+      "scope": "FAST processor artifact.",
+      "basis": "Action tokens are distinct from language-model tokens.",
+      "unit": "tokens"
+    },
+    "action_dimension": {
+      "kind": "integer",
+      "definition": "Action dimension declared by the processor.",
+      "scope": "FAST processor artifact.",
+      "basis": "Null is explicitly published and is distinct from zero."
+    },
+    "author_model_type": {
+      "kind": "text",
+      "definition": "Model type as described in the author overview.",
+      "scope": "Named model in its own model card.",
+      "basis": "A descriptive phrase attached to a verified model heading, independent of software library or task label."
+    },
+    "embedding_dimensions": {
+      "kind": "integer",
+      "unit": "dimensions",
+      "definition": "Width of the fixed output embedding returned for the named model.",
+      "scope": "Models whose published output width is a single fixed value.",
+      "basis": "Cohere v3 reports one width per model; user-selectable output sizes and internal encoder width have different meanings."
+    },
+    "max_input_tokens": {
+      "kind": "integer",
+      "unit": "tokens",
+      "definition": "Maximum token count accepted for a single input.",
+      "scope": "Explicit catalog input limits and input-only embedding models.",
+      "basis": "models.dev defines limit.input separately from its total context. Cohere names the token limit for one embedding input."
+    },
+    "api_model_code": {
+      "kind": "text",
+      "definition": "Exact model code shown for API requests by the vendor.",
+      "scope": "Named vendor API models.",
+      "basis": "The Google public catalog labels the code explicitly; a display title or a service gateway route can use a different spelling."
+    }
+  },
+  "terms": {
+    "modality": {
+      "text": {
+        "label": "Text",
+        "definition": "A text sequence."
+      },
+      "image": {
+        "label": "Image",
+        "definition": "A still image."
+      },
+      "audio": {
+        "label": "Audio",
+        "definition": "An audio signal."
+      },
+      "video": {
+        "label": "Video",
+        "definition": "A sequence of image frames."
+      },
+      "file": {
+        "label": "File",
+        "definition": "A file whose specific document format is not stated by this label."
+      },
+      "embedding": {
+        "label": "Embedding",
+        "definition": "A numerical representation exported or accepted by the model."
+      },
+      "pdf": {
+        "label": "PDF",
+        "definition": "A Portable Document Format document explicitly listed as an input type."
+      }
+    },
+    "task": {
+      "text-generation": {
+        "label": "Text generation",
+        "definition": "Produces text from a prompt."
+      },
+      "sentence-similarity": {
+        "label": "Sentence similarity",
+        "definition": "Compares the meaning of passages or produces representations for such comparison."
+      },
+      "text-classification": {
+        "label": "Text classification",
+        "definition": "Assigns scores or labels to text inputs."
+      },
+      "zero-shot-image-classification": {
+        "label": "Zero-shot image classification",
+        "definition": "Scores candidate labels for an image without examples for those labels."
+      },
+      "image-text-to-text": {
+        "label": "Image and text to text",
+        "definition": "Uses visual and textual input to produce text."
+      },
+      "mask-generation": {
+        "label": "Mask generation",
+        "definition": "Produces masks identifying image regions."
+      },
+      "text-to-image": {
+        "label": "Text to image",
+        "definition": "Generates images from a textual prompt."
+      },
+      "text-to-video": {
+        "label": "Text to video",
+        "definition": "Generates video from a textual prompt."
+      },
+      "automatic-speech-recognition": {
+        "label": "Speech recognition",
+        "definition": "Transcribes spoken audio as text."
+      },
+      "text-to-audio": {
+        "label": "Text to audio",
+        "definition": "Produces audio from text."
+      },
+      "robotics": {
+        "label": "Robotics",
+        "definition": "Repository task label for models or processors used with robots."
+      },
+      "time-series-forecasting": {
+        "label": "Time series forecasting",
+        "definition": "Predicts future values from an observed time series."
+      }
+    },
+    "band": {
+      "B02": "Spectral band B02",
+      "B03": "Spectral band B03",
+      "B04": "Spectral band B04",
+      "B05": "Spectral band B05",
+      "B06": "Spectral band B06",
+      "B07": "Spectral band B07"
+    }
+  },
+  "subjects": {
+    "model:hf/Qwen/Qwen3-8B": {
+      "kind": "model",
+      "label": "Qwen3-8B"
+    },
+    "model:hf/Qwen/Qwen3-14B": {
+      "kind": "model",
+      "label": "Qwen3-14B"
+    },
+    "artifact:hf/Qwen/Qwen3-8B/generation_config.json": {
+      "kind": "artifact",
+      "label": "Qwen/Qwen3-8B generation config"
+    },
+    "model:hf/deepseek-ai/DeepSeek-V3.2": {
+      "kind": "model",
+      "label": "DeepSeek-V3.2"
+    },
+    "artifact:hf/deepseek-ai/DeepSeek-V3.2/generation_config.json": {
+      "kind": "artifact",
+      "label": "deepseek-ai/DeepSeek-V3.2 generation config"
+    },
+    "artifact:hf/Qwen/Qwen3-8B/weights": {
+      "kind": "artifact",
+      "label": "Qwen3-8B weight set"
+    },
+    "artifact:hf/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/config.json": {
+      "kind": "artifact",
+      "label": "ibm-nasa-geospatial/Prithvi-EO-2.0-300M config.json"
+    },
+    "artifact:hf/openai/whisper-large-v3/preprocessor_config.json": {
+      "kind": "artifact",
+      "label": "openai/whisper-large-v3 preprocessor_config.json"
+    },
+    "artifact:hf/physical-intelligence/fast/processor_config.json": {
+      "kind": "artifact",
+      "label": "physical-intelligence/fast processor_config.json"
+    },
+    "model:openai/gpt-4.1": {
+      "kind": "model",
+      "label": "gpt-4.1"
+    },
+    "model:openai/gpt-4.1-mini": {
+      "kind": "model",
+      "label": "gpt-4.1-mini"
+    },
+    "model:openai/gpt-4.1-nano": {
+      "kind": "model",
+      "label": "gpt-4.1-nano"
+    },
+    "model:openai/gpt-4o": {
+      "kind": "model",
+      "label": "gpt-4o"
+    },
+    "model:openai/gpt-4o-mini": {
+      "kind": "model",
+      "label": "gpt-4o-mini"
+    },
+    "model:cohere/embed-english-v3.0": {
+      "kind": "model",
+      "label": "embed-english-v3.0"
+    },
+    "model:cohere/embed-english-light-v3.0": {
+      "kind": "model",
+      "label": "embed-english-light-v3.0"
+    },
+    "model:google/models/gemini-4-carbon": {
+      "kind": "model",
+      "label": "gemini-4-carbon"
+    },
+    "model:google/models/gemini-4-neon": {
+      "kind": "model",
+      "label": "gemini-4-neon"
+    }
+  },
+  "documents": {
+    "qwen-launch": [
+      {
+        "form": "table",
+        "field": "layer_count",
+        "row_header": "Models",
+        "column": "Layers",
+        "rows": {
+          "Qwen3-8B": "model:hf/Qwen/Qwen3-8B",
+          "Qwen3-14B": "model:hf/Qwen/Qwen3-14B"
+        }
+      }
+    ],
+    "openai-launch": [
+      {
+        "form": "passage",
+        "field": "launch_context_tokens",
+        "anchors": [
+          "launching three new models",
+          "GPT-4.1, GPT-4.1 mini, and GPT-4.1 nano",
+          "million tokens of context"
+        ],
+        "pattern": "([0-9]+) million tokens of context",
+        "scale": 1000000,
+        "bindings": [
+          {
+            "subject": "model:openai/gpt-4.1",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "GPT-4.1,",
+            "reason": "Model named in the subject clause of the reviewed source sentence."
+          },
+          {
+            "subject": "model:openai/gpt-4.1-mini",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "GPT-4.1 mini,",
+            "reason": "Model named in the subject clause of the reviewed source sentence."
+          },
+          {
+            "subject": "model:openai/gpt-4.1-nano",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "GPT-4.1 nano",
+            "reason": "Model named in the subject clause of the reviewed source sentence."
+          },
+          {
+            "subject": "model:openai/gpt-4o",
+            "role": "mention",
+            "status": "confirmed",
+            "anchor": "outperform GPT-4o",
+            "reason": "Comparison object in a separate clause."
+          },
+          {
+            "subject": "model:openai/gpt-4o-mini",
+            "role": "mention",
+            "status": "confirmed",
+            "anchor": "GPT-4o mini",
+            "reason": "Comparison object in a separate clause."
+          }
+        ],
+        "text_sha256": "97c0a8d79aed91d11a91e2d4fe2df271a5d5c43cb68614d28eb4a0003e7cd623"
+      },
+      {
+        "form": "table",
+        "field": "launch_input_price",
+        "row_header": "Model(Prices are per 1M tokens)",
+        "column": "Input",
+        "currency_prefix": "$",
+        "rows": {
+          "gpt-4.1": "model:openai/gpt-4.1",
+          "gpt-4.1-mini": "model:openai/gpt-4.1-mini",
+          "gpt-4.1-nano": "model:openai/gpt-4.1-nano"
+        }
+      }
+    ],
+    "qwen-card": [
+      {
+        "form": "passage",
+        "field": "native_context_tokens",
+        "anchors": [
+          "Context Length:",
+          "natively",
+          "tokens with YaRN"
+        ],
+        "pattern": "([0-9,]+) natively",
+        "condition": null,
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Context Length:",
+            "reason": "Pinned model card or matching repository mirror, unique model heading and overview line."
+          }
+        ],
+        "text_sha256": "5010cc431ed6773fcec4e58d15b340a9f4359719ad5cea6928acde284ea48cc7"
+      },
+      {
+        "form": "passage",
+        "field": "extended_context_tokens",
+        "anchors": [
+          "Context Length:",
+          "natively",
+          "tokens with YaRN"
+        ],
+        "pattern": "([0-9,]+) tokens with YaRN",
+        "condition": "YaRN enabled",
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Context Length:",
+            "reason": "Pinned model card or matching repository mirror, unique model heading and overview line."
+          }
+        ],
+        "text_sha256": "5010cc431ed6773fcec4e58d15b340a9f4359719ad5cea6928acde284ea48cc7"
+      },
+      {
+        "form": "passage",
+        "field": "author_model_type",
+        "anchors": [
+          "- Type: Causal Language Models"
+        ],
+        "pattern": "Type: (Causal Language Models)$",
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Type:",
+            "reason": "Model overview beneath the checked Qwen3-8B heading."
+          }
+        ],
+        "text_sha256": "7098c24edc9d330b9f0b623b96f93d6ade21712b1f99a28f991eea7418bb46d6"
+      }
+    ],
+    "qwen-card-mirror": [
+      {
+        "form": "passage",
+        "field": "native_context_tokens",
+        "anchors": [
+          "Context Length:",
+          "natively",
+          "tokens with YaRN"
+        ],
+        "pattern": "([0-9,]+) natively",
+        "condition": null,
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Context Length:",
+            "reason": "Pinned model card or matching repository mirror, unique model heading and overview line."
+          }
+        ],
+        "text_sha256": "5010cc431ed6773fcec4e58d15b340a9f4359719ad5cea6928acde284ea48cc7"
+      },
+      {
+        "form": "passage",
+        "field": "extended_context_tokens",
+        "anchors": [
+          "Context Length:",
+          "natively",
+          "tokens with YaRN"
+        ],
+        "pattern": "([0-9,]+) tokens with YaRN",
+        "condition": "YaRN enabled",
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Context Length:",
+            "reason": "Pinned model card or matching repository mirror, unique model heading and overview line."
+          }
+        ],
+        "text_sha256": "5010cc431ed6773fcec4e58d15b340a9f4359719ad5cea6928acde284ea48cc7"
+      },
+      {
+        "form": "passage",
+        "field": "author_model_type",
+        "anchors": [
+          "- Type: Causal Language Models"
+        ],
+        "pattern": "Type: (Causal Language Models)$",
+        "bindings": [
+          {
+            "subject": "model:hf/Qwen/Qwen3-8B",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "Type:",
+            "reason": "Model overview beneath the checked Qwen3-8B heading."
+          }
+        ],
+        "text_sha256": "7098c24edc9d330b9f0b623b96f93d6ade21712b1f99a28f991eea7418bb46d6"
+      }
+    ],
+    "cohere-embed-catalog": [
+      {
+        "form": "table",
+        "row_header": "Latest Model",
+        "column": "Dimensions",
+        "rows": {
+          "embed-english-v3.0": "model:cohere/embed-english-v3.0",
+          "embed-english-light-v3.0": "model:cohere/embed-english-light-v3.0"
+        },
+        "field": "embedding_dimensions"
+      },
+      {
+        "form": "table",
+        "row_header": "Latest Model",
+        "column": "Max Tokens (Context Length)",
+        "rows": {
+          "embed-english-v3.0": "model:cohere/embed-english-v3.0",
+          "embed-english-light-v3.0": "model:cohere/embed-english-light-v3.0"
+        },
+        "field": "max_input_tokens"
+      }
+    ],
+    "google-public-catalog": [
+      {
+        "form": "passage",
+        "anchors": [
+          "*Model code*",
+          "**gemini-4-carbon**"
+        ],
+        "text_sha256": "a28b1ddf6792418db86002dceea3609689bb2cffb9ad9dc0ef2d62c005f8544a",
+        "pattern": "\\*Model code\\* \\*\\*([a-z0-9.-]+)\\*\\*",
+        "field": "api_model_code",
+        "bindings": [
+          {
+            "subject": "model:google/models/gemini-4-carbon",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "gemini-4-carbon",
+            "reason": "Exact native code on the model-code line of the official catalog."
+          }
+        ]
+      },
+      {
+        "form": "passage",
+        "anchors": [
+          "*Model code*",
+          "**gemini-4-neon**"
+        ],
+        "text_sha256": "020eb244a2cb93503393921dcec5efcf0c5abc832b2e80864f35852bbe90f82d",
+        "pattern": "\\*Model code\\* \\*\\*([a-z0-9.-]+)\\*\\*",
+        "field": "api_model_code",
+        "bindings": [
+          {
+            "subject": "model:google/models/gemini-4-neon",
+            "role": "subject",
+            "status": "confirmed",
+            "anchor": "gemini-4-neon",
+            "reason": "Exact native code on the model-code line of the official catalog."
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "target": "qwen-launch",
+      "field": "layer_count",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 36,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-launch",
+      "field": "layer_count",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 40,
+      "forbidden": true
+    },
+    {
+      "target": "qwen-launch",
+      "field": "layer_count",
+      "subject": "model:hf/Qwen/Qwen3-14B",
+      "value": 40,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-launch",
+      "field": "layer_count",
+      "subject": "model:hf/Qwen/Qwen3-14B",
+      "value": 36,
+      "forbidden": true
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_input_price",
+      "subject": "model:openai/gpt-4.1",
+      "value": "2.00",
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_context_tokens",
+      "subject": "model:openai/gpt-4.1",
+      "value": 1000000,
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_input_price",
+      "subject": "model:openai/gpt-4.1-mini",
+      "value": "0.40",
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_context_tokens",
+      "subject": "model:openai/gpt-4.1-mini",
+      "value": 1000000,
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_input_price",
+      "subject": "model:openai/gpt-4.1-nano",
+      "value": "0.10",
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_context_tokens",
+      "subject": "model:openai/gpt-4.1-nano",
+      "value": 1000000,
+      "forbidden": false
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_context_tokens",
+      "subject": "model:openai/gpt-4o",
+      "value": 1000000,
+      "forbidden": true
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_context_tokens",
+      "subject": "model:openai/gpt-4o-mini",
+      "value": 1000000,
+      "forbidden": true
+    },
+    {
+      "target": "openai-launch",
+      "field": "launch_input_price",
+      "subject": "model:openai/gpt-4.1-mini",
+      "value": "2.00",
+      "forbidden": true
+    },
+    {
+      "target": "qwen-card",
+      "field": "native_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 32768,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-card",
+      "field": "extended_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 131072,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-card",
+      "field": "native_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 131072,
+      "forbidden": true
+    },
+    {
+      "target": "qwen-card-mirror",
+      "field": "native_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 32768,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-card-mirror",
+      "field": "extended_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 131072,
+      "forbidden": false
+    },
+    {
+      "target": "qwen-card-mirror",
+      "field": "native_context_tokens",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": 131072,
+      "forbidden": true
+    },
+    {
+      "target": "qwen-card",
+      "field": "author_model_type",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": "Causal Language Models",
+      "forbidden": false
+    },
+    {
+      "target": "qwen-card-mirror",
+      "field": "author_model_type",
+      "subject": "model:hf/Qwen/Qwen3-8B",
+      "value": "Causal Language Models",
+      "forbidden": false
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "embedding_dimensions",
+      "subject": "model:cohere/embed-english-v3.0",
+      "value": 1024,
+      "forbidden": false
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "embedding_dimensions",
+      "subject": "model:cohere/embed-english-v3.0",
+      "value": 384,
+      "forbidden": true
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "max_input_tokens",
+      "subject": "model:cohere/embed-english-v3.0",
+      "value": 512,
+      "forbidden": false
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "embedding_dimensions",
+      "subject": "model:cohere/embed-english-light-v3.0",
+      "value": 384,
+      "forbidden": false
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "embedding_dimensions",
+      "subject": "model:cohere/embed-english-light-v3.0",
+      "value": 1024,
+      "forbidden": true
+    },
+    {
+      "target": "cohere-embed-catalog",
+      "field": "max_input_tokens",
+      "subject": "model:cohere/embed-english-light-v3.0",
+      "value": 512,
+      "forbidden": false
+    },
+    {
+      "target": "google-public-catalog",
+      "field": "api_model_code",
+      "subject": "model:google/models/gemini-4-carbon",
+      "value": "gemini-4-carbon",
+      "forbidden": false
+    },
+    {
+      "target": "google-public-catalog",
+      "field": "api_model_code",
+      "subject": "model:google/models/gemini-4-carbon",
+      "value": "gemini-4-neon",
+      "forbidden": true
+    },
+    {
+      "target": "google-public-catalog",
+      "field": "api_model_code",
+      "subject": "model:google/models/gemini-4-neon",
+      "value": "gemini-4-neon",
+      "forbidden": false
+    },
+    {
+      "target": "google-public-catalog",
+      "field": "api_model_code",
+      "subject": "model:google/models/gemini-4-neon",
+      "value": "gemini-4-carbon",
+      "forbidden": true
+    }
+  ]
+}
