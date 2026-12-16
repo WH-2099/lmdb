@@ -24,7 +24,8 @@ sqlite3 -readonly -header work/catalog.sqlite < examples/read.sql
 每次独立采集使用新的批次目录。
 对同一批次重复运行 `fetch` 会使用该批次固定的来源计划，复用原件摘要仍然正确的成功请求，重试失败项。
 `batch.json` 记下请求结果、时间、最终 URL 和摘要，`objects/` 按摘要保存原件和采集时的配置。
-公开目录交付经过选取的事实、来源位置及可用状态，维护者在本地保留完整原件。
+SQLite 目录交付经过选取的事实、来源位置及可用状态。
+本分支也保存了这次交接的三批采集原件，可用来离线重建首批目录。[恢复步骤](docs/handoff.md#恢复采集原件)
 
 更新字段、词表或归属决定后，可用原来的批次离线重算。
 目录中的 `capture_revision` 和 `dictionary_revision` 可以分别查到采集规则和此次解释所用规则的摘要。

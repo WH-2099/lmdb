@@ -31,7 +31,7 @@ sqlite3 -bail -readonly -header research/2026-12-02/catalog.sqlite < examples/re
 | [读者判例](../tests/fixtures/field_readings.tsv) | 23 个案例检查陌生词、部分可读集合、缺键和有依据的默认值。修订映射后对同批原件重建，并用同一读者核对结果。CLI 显示版本 `1`，采集清单和 SQLite 的格式标记也均为 `1`。 |
 
 交接时已通过格式检查、Clippy 和 5 个集成测试。
-从维护端备份解出的原件重新建库，与分支中的 SQLite 逐字节一致。
+从交接原件包解出正式批次重新建库，与分支中的 SQLite 逐字节一致。
 
 ## 接下来做什么
 
@@ -58,16 +58,14 @@ sqlite3 -bail -readonly -header research/2026-12-02/catalog.sqlite < examples/re
 
 ## 恢复采集原件
 
-公开分支含时间固定的事实目录、清单和样本盘点。
-来源配置指定完整原件由维护者本地留存。
-旧机器的 `~/.local/share/model-catalog/handoff/lmdb-2026-12-16.tar.xz` 是私下转交的原件包。
-需要重跑文档提取或复核当时的原文时，将包复制到新检出的仓库的 `work/` 目录，并在仓库根目录执行以下命令。
+2026-12-17，三批采集的完整原件已随本分支保存。[原件包](../research/2026-12-02/lmdb-2026-12-16.tar.xz)
+在新检出的仓库根目录执行以下命令，校验原件包并用正式批次重建首批目录。
 
 ```sh
 sha256sum -c <<'SHA256'
-e69387e46f56e3440bdc3b03ee2898ec36643d9e6fd98f24387e5b93f342a3f2  work/lmdb-2026-12-16.tar.xz
+e69387e46f56e3440bdc3b03ee2898ec36643d9e6fd98f24387e5b93f342a3f2  research/2026-12-02/lmdb-2026-12-16.tar.xz
 SHA256
-tar -xJf work/lmdb-2026-12-16.tar.xz
+tar -xJf research/2026-12-02/lmdb-2026-12-16.tar.xz
 cargo run --locked -- build --batch work/batches/phase1 --registry config/registry.json --output work/catalog.sqlite
 cmp research/2026-12-02/catalog.sqlite work/catalog.sqlite
 ```
