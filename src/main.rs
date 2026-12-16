@@ -4,7 +4,7 @@ use model_catalog::{catalog, fetch};
 use std::path::PathBuf;
 
 #[derive(Parser)]
-#[command(version, about = "Collect and build a model metadata catalog")]
+#[command(version = env!("CARGO_PKG_VERSION_MAJOR"), about = "Collect and build a model metadata catalog")]
 struct Cli {
     #[command(subcommand)]
     command: Command,

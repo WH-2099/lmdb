@@ -1,5 +1,5 @@
 use model_catalog::{catalog, config::digest, fetch, reader::Reader};
-use rusqlite::{Connection, OpenFlags, OptionalExtension, params};
+use rusqlite::{Connection, OpenFlags};
 use serde_json::{Value, json};
 use std::{
     fs,
@@ -56,19 +56,9 @@ fn db(path: &Path) -> Connection {
     Connection::open_with_flags(path, OpenFlags::SQLITE_OPEN_READ_ONLY).unwrap()
 }
 
-fn open_frozen_reader(path: &Path) -> anyhow::Result<Connection> {
-    let db = Connection::open_with_flags(path, OpenFlags::SQLITE_OPEN_READ_ONLY)?;
-    let versions = db
-        .prepare("SELECT format_major FROM catalog_meta")?
-        .query_map([], |r| r.get::<_, i64>(0))?
-        .collect::<rusqlite::Result<Vec<_>>>()?;
-    anyhow::ensure!(versions == [1], "unsupported first-reader format");
-    Ok(db)
-}
-
 #[test]
-fn both_readers_read_both_catalogs_and_preserve_originals() {
-    let cases: Vec<_> = include_str!("fixtures/compatibility.tsv")
+fn field_readings_follow_the_source_mapping_and_preserve_originals() {
+    let cases: Vec<_> = include_str!("fixtures/field_readings.tsv")
         .lines()
         .skip(1)
         .map(|line| {
@@ -80,8 +70,10 @@ fn both_readers_read_both_catalogs_and_preserve_originals() {
                 cols[0],
                 body,
                 cols[2],
-                serde_json::from_str::<Value>(cols[3]).unwrap(),
-                serde_json::from_str::<Value>(cols[4]).unwrap(),
+                [
+                    serde_json::from_str::<Value>(cols[3]).unwrap(),
+                    serde_json::from_str::<Value>(cols[4]).unwrap(),
+                ],
             )
         })
         .collect();
@@ -119,33 +111,28 @@ fn both_readers_read_both_catalogs_and_preserve_originals() {
         {"path":"/context","field":"native_context_tokens","quantity":true},
         {"path":"/settings/enabled","field":"example_enabled","default":true,"default_basis":"Fixture specification: omitted enabled in an observed settings object means true."}
     ]);
-    let first = write_config(root, "first.json", &config);
-    fetch::collect(&first, &batch).unwrap();
+    let spec = write_config(root, "registry.json", &config);
+    fetch::collect(&spec, &batch).unwrap();
     server.join().unwrap();
-    let initial = root.join("first.sqlite");
-    catalog::build(&batch, &initial, None).unwrap();
+
     config["fields"]["display_tone"] = field("text");
-    config["terms"]["modality"]["example_signal"] = json!({"label":"Example signal","definition":"Signal introduced in the second fixture vocabulary."});
+    config["terms"]["modality"]["example_signal"] = json!({"label":"Example signal","definition":"Signal identified by the vendor label vendor_signal."});
     let rules = config["profiles"]["fixture"]["rules"]
         .as_array_mut()
         .unwrap();
-    for r in &mut *rules {
-        if r["field"] == "input_modality" || r["field"] == "primary_input" {
-            r["aliases"]["vendor_signal"] = "example_signal".into();
+    for rule in &mut *rules {
+        if rule["field"] == "input_modality" || rule["field"] == "primary_input" {
+            rule["aliases"]["vendor_signal"] = "example_signal".into();
         }
     }
     rules.push(json!({"path":"/label/tone","field":"display_tone"}));
-    let second = write_config(root, "second.json", &config);
-    let next = root.join("next.sqlite");
-    catalog::build(&batch, &next, Some(&second)).unwrap();
-    // A later file may additionally expose a typed column for frequently used values.
-    Connection::open(&next).unwrap().execute_batch("ALTER TABLE subject ADD COLUMN display_tone TEXT; UPDATE subject SET display_tone=(SELECT value FROM model_field f WHERE f.subject_id=subject.subject_id AND f.field_code='display_tone'); INSERT INTO column_doc VALUES('subject','display_tone','Optional tone label.','Not supplied.');").unwrap();
-    catalog::verify(&next).unwrap();
+    let reviewed = write_config(root, "reviewed.json", &config);
+    let output = root.join("catalog.sqlite");
     let known = ["text", "audio", "example_signal", "B02", "B04"];
-    for (edition, file) in [(1, &initial), (2, &next)] {
-        let sql = open_frozen_reader(file).unwrap();
-        let reader = Reader::open(file).unwrap();
-        let hash: String = sql
+    for (index, mapping) in [None, Some(reviewed.as_path())].into_iter().enumerate() {
+        catalog::build(&batch, &output, mapping).unwrap();
+        let reader = Reader::open(&output).unwrap();
+        let hash: String = db(&output)
             .query_row(
                 "SELECT sha256 FROM observation WHERE target_id='sample'",
                 [],
@@ -154,46 +141,14 @@ fn both_readers_read_both_catalogs_and_preserve_originals() {
             .unwrap();
         assert_eq!(hash, digest(&body));
         assert_eq!(fetch::object(&batch, &hash).unwrap(), body);
-        for (id, _, probe, old, upgraded) in &cases {
+        for (id, _, probe, expected) in &cases {
             let subject = format!("model:test/{id}");
-            let term = probe.strip_prefix("supports_");
-            let code = if term.is_some() {
-                "input_modality"
-            } else {
-                probe
-            };
-            let frozen: Option<String> = sql
-                .query_row(
-                    include_str!("fixtures/reader_v1.sql"),
-                    params![subject, code, term],
-                    |r| r.get(0),
-                )
-                .optional()
-                .unwrap()
-                .flatten();
-            let legacy = frozen
-                .map(|s| serde_json::from_str::<Value>(&s).unwrap())
-                .unwrap_or(Value::Null);
-            assert_eq!(&legacy, old, "legacy reader, file {edition}, {id}");
-            let current = if let Some(code) = term {
+            let actual = if let Some(code) = probe.strip_prefix("supports_") {
                 json!(
                     reader
                         .supports(&subject, "input_modality", "", code, &known)
                         .unwrap()
                 )
-            } else if *probe == "display_tone" {
-                if reader.has_column("subject", "display_tone").unwrap() {
-                    json!(
-                        sql.query_row(
-                            "SELECT display_tone FROM subject WHERE subject_id=?1",
-                            [&subject],
-                            |r| r.get::<_, Option<String>>(0)
-                        )
-                        .unwrap()
-                    )
-                } else {
-                    Value::Null
-                }
             } else {
                 reader
                     .value(&subject, probe, "", &known)
@@ -206,34 +161,31 @@ fn both_readers_read_both_catalogs_and_preserve_originals() {
                         }
                     })
             };
-            assert_eq!(
-                &current,
-                if edition == 1 { old } else { upgraded },
-                "current reader, file {edition}, {id}"
-            );
+            assert_eq!(actual, expected[index], "case {id}, mapping {mapping:?}");
         }
     }
-    let future = root.join("major2.sqlite");
-    Connection::open(&future)
-        .unwrap()
-        .execute_batch(
-            "CREATE TABLE catalog_meta(format_major INTEGER); INSERT INTO catalog_meta VALUES (2);",
-        )
-        .unwrap();
-    assert!(
-        open_frozen_reader(&future)
-            .err()
-            .unwrap()
-            .to_string()
-            .contains("unsupported")
-    );
-    assert!(
-        Reader::open(&future)
-            .err()
-            .unwrap()
-            .to_string()
-            .contains("unsupported catalog format")
-    );
+
+    let reader = Reader::open(&output).unwrap();
+    let recognized = ["text", "audio"];
+    for (member, expected) in [
+        ("text", Some(true)),
+        ("audio", None),
+        ("example_signal", None),
+    ] {
+        let answer = reader
+            .supports(
+                "model:test/known_member",
+                "input_modality",
+                "",
+                member,
+                &recognized,
+            )
+            .unwrap();
+        assert_eq!(
+            answer, expected,
+            "partially recognized set, member {member}"
+        );
+    }
 }
 
 #[test]

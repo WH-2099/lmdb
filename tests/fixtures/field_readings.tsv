@@ -1,6 +1,6 @@
-case_id	source_json	read	baseline_json	upgraded_pair_json
+case_id	source_json	read	expected_json	expected_with_mapping_json
 independent_fields	{"label":{"name":"M","tone":"warm"},"extra":{"x":1}}	display_name	"M"	"M"
-new_optional_column	{"label":{"name":"M","tone":"warm"}}	display_tone	null	"warm"
+optional_source_field	{"label":{"name":"M","tone":"warm"}}	display_tone	null	"warm"
 known_scalar_term	{"primary_input":"text"}	primary_input	"text"	"text"
 new_scalar_term	{"primary_input":"vendor_signal"}	primary_input	null	"example_signal"
 known_member	{"inputs":["text","vendor_signal"],"exhaustive":true}	supports_text	true	true

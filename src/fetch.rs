@@ -216,7 +216,11 @@ pub fn collect(registry_path: &Path, path: &Path) -> Result<()> {
     batch.save(path)?;
     let client = Client::builder()
         .timeout(Duration::from_secs(30))
-        .user_agent("model-catalog/0.1")
+        .user_agent(concat!(
+            env!("CARGO_PKG_NAME"),
+            "/",
+            env!("CARGO_PKG_VERSION_MAJOR")
+        ))
         .build()?;
     for target in &registry.targets {
         let obs = &batch.observations[&target.id];

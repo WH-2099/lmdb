@@ -28,13 +28,6 @@ impl Reader {
         Ok(Self { db })
     }
 
-    pub fn has_column(&self, table: &str, column: &str) -> Result<bool> {
-        Ok(self
-            .db
-            .prepare("SELECT 1 FROM pragma_table_xinfo(?1) WHERE name=?2")?
-            .exists((table, column))?)
-    }
-
     /// Read the reported value when confirmed sources agree. A list may contain examples only.
     pub fn value(
         &self,
