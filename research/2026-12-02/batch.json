@@ -1,0 +1,339 @@
+{
+  "version": 1,
+  "registry_sha256": "93aa8dc54c575bb9c3e314f1f0740e3ba95554d6dca77b84f31b4ea85e401683",
+  "observations": {
+    "cohere-embed-catalog": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:52Z",
+      "final_url": "https://docs.cohere.com/docs/cohere-embed",
+      "http_status": 200,
+      "sha256": "647162573fe49b4f5ad0657bc15043271449f468544d34c6ddcd26b765ddc66e",
+      "records": 2,
+      "detail": null
+    },
+    "deepseek-config": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:43Z",
+      "final_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/raw/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/config.json",
+      "http_status": 200,
+      "sha256": "c7fa8b191e9936d8e6a57d864baab82b792fae16a116416cdd3a75ba76bc5af1",
+      "records": 1,
+      "detail": null
+    },
+    "deepseek-generation": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:43Z",
+      "final_url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2/raw/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6/generation_config.json",
+      "http_status": 200,
+      "sha256": "c9ce7f8d4a66c6cedd053650db3596328f241f00a7e49e67b89e5c9e336e7205",
+      "records": 1,
+      "detail": null
+    },
+    "fast-processor": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:44Z",
+      "final_url": "https://huggingface.co/physical-intelligence/fast/raw/ec4d7aa71691cac0b8bed6942be45684db2110f4/processor_config.json",
+      "http_status": 200,
+      "sha256": "f40cfbb1020858fe1d48c0f946b0c1315a90d6e84aa82710036f24f4c167706a",
+      "records": 1,
+      "detail": null
+    },
+    "google-api-planned": {
+      "status": "unrequested",
+      "fetched_at": null,
+      "final_url": null,
+      "http_status": null,
+      "sha256": null,
+      "records": null,
+      "detail": null
+    },
+    "google-public-catalog": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:53Z",
+      "final_url": "https://aistudio.google.com/docs/models.md",
+      "http_status": 200,
+      "sha256": "07a63bfd1a6ec51f7443026a817d583a59968abb5162df662b58c2dd948a27a6",
+      "records": 2,
+      "detail": null
+    },
+    "hf-amazon-chronos-2": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:41Z",
+      "final_url": "https://huggingface.co/api/models/amazon/chronos-2/revision/29ec3766d36d6f73f0696f85560a422f50e8498c",
+      "http_status": 200,
+      "sha256": "dccd7d5f6c2c2c9440a006de0ebe794920256ac2e511a05b4d1e3520c2b917c9",
+      "records": 1,
+      "detail": null
+    },
+    "hf-baai-bge-m3": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:38Z",
+      "final_url": "https://huggingface.co/api/models/BAAI/bge-m3/revision/5617a9f61b028005a4858fdac845db406aefb181",
+      "http_status": 200,
+      "sha256": "ebb9a7b1c127184a09caacd5fc17d2f62d64d6a7b2a145343f27eee80b006677",
+      "records": 1,
+      "detail": null
+    },
+    "hf-baai-bge-reranker-v2-m3": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:39Z",
+      "final_url": "https://huggingface.co/api/models/BAAI/bge-reranker-v2-m3/revision/953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "http_status": 200,
+      "sha256": "d7ddff346232915e9cda453b61e141f3021c2aca359e8abb5cebae7d820dec16",
+      "records": 1,
+      "detail": null
+    },
+    "hf-black-forest-labs-flux.1-schnell": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:40Z",
+      "final_url": "https://huggingface.co/api/models/black-forest-labs/FLUX.1-schnell/revision/169573f54945f633efbe126a40a5676b4228363c",
+      "http_status": 200,
+      "sha256": "d552f1576533df608a86180cb9e1c21d32dceba3f70695e87ff381e308a4e0d5",
+      "records": 1,
+      "detail": null
+    },
+    "hf-deepseek-ai-deepseek-v3.2": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:38Z",
+      "final_url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-V3.2/revision/a7e62ac04ecb2c0a54d736dc46601c5606cf10a6",
+      "http_status": 200,
+      "sha256": "7c6bc6b1eeaa0222715872d85328a94960e65412ee58b5596fe507abec9c3fb2",
+      "records": 1,
+      "detail": null
+    },
+    "hf-facebook-musicgen-small": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:41Z",
+      "final_url": "https://huggingface.co/api/models/facebook/musicgen-small/revision/4c8334b02c6ec4e8664a91979669a501ec497792",
+      "http_status": 200,
+      "sha256": "4719a88385fa6e442082563bed1aeeb33f6a0bd127e7d2a46c6a77e10b1d99e9",
+      "records": 1,
+      "detail": null
+    },
+    "hf-facebook-sam2.1-hiera-base-plus": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:39Z",
+      "final_url": "https://huggingface.co/api/models/facebook/sam2.1-hiera-base-plus/revision/b7320756a13354e7530a63935656d35b2f91a290",
+      "http_status": 200,
+      "sha256": "2ae43e65e1d2a06baf6f9f6a0c6e3601d3c9ab768311fc147ed92e6495511b16",
+      "records": 1,
+      "detail": null
+    },
+    "hf-google-siglip2-base-patch16-224": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:39Z",
+      "final_url": "https://huggingface.co/api/models/google/siglip2-base-patch16-224/revision/75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2",
+      "http_status": 200,
+      "sha256": "249dc1bfdbf2d20574d1ca4973612a11df8d16e0869ac94051bc3c4091406803",
+      "records": 1,
+      "detail": null
+    },
+    "hf-ibm-nasa-geospatial-prithvi-eo-2.0-300m": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:42Z",
+      "final_url": "https://huggingface.co/api/models/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/revision/9eb1b1102806593963daa333bcc491b1c6f8562f",
+      "http_status": 200,
+      "sha256": "37e66cc83e3f51d09339b73dc89b56953b1ca96e613b0d3191ff3b848af51f2e",
+      "records": 1,
+      "detail": null
+    },
+    "hf-microsoft-florence-2-base": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:39Z",
+      "final_url": "https://huggingface.co/api/models/microsoft/Florence-2-base/revision/5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac",
+      "http_status": 200,
+      "sha256": "181c854b9398fb9cf7bb4f346807ca8a0e8edbd47213d24942ca0812f436a2cc",
+      "records": 1,
+      "detail": null
+    },
+    "hf-openai-whisper-large-v3": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:40Z",
+      "final_url": "https://huggingface.co/api/models/openai/whisper-large-v3/revision/06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "http_status": 200,
+      "sha256": "0b6e02f47c8a5ee0e2a7918d313a81ce70f7915664a42f45a602bb3e645f5c97",
+      "records": 1,
+      "detail": null
+    },
+    "hf-openvla-openvla-7b": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:42Z",
+      "final_url": "https://huggingface.co/api/models/openvla/openvla-7b/revision/47a0ec7fc4ec123775a391911046cf33cf9ed83f",
+      "http_status": 200,
+      "sha256": "b869d832efc9b9ada875029089c5ed527bfc4e8676f07695a2edf02375a181c9",
+      "records": 1,
+      "detail": null
+    },
+    "hf-paddlepaddle-paddleocr-vl": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:42Z",
+      "final_url": "https://huggingface.co/api/models/PaddlePaddle/PaddleOCR-VL/revision/dae2996584399c9fb7eabfeecf8acd2c7cae95b7",
+      "http_status": 200,
+      "sha256": "2052eec51df0fe258ac8a453fa235b035f5e3c82b823637493f4078149c517df",
+      "records": 1,
+      "detail": null
+    },
+    "hf-physical-intelligence-fast": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:41Z",
+      "final_url": "https://huggingface.co/api/models/physical-intelligence/fast/revision/ec4d7aa71691cac0b8bed6942be45684db2110f4",
+      "http_status": 200,
+      "sha256": "0bd8b7276d6d01d4dfb777c104fb31a506e95e70dc2eeeb3f827db4bc27067f6",
+      "records": 1,
+      "detail": null
+    },
+    "hf-qwen-qwen3-8b": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:38Z",
+      "final_url": "https://huggingface.co/api/models/Qwen/Qwen3-8B/revision/b968826d9c46dd6066d109eabc6255188de91218",
+      "http_status": 200,
+      "sha256": "f924acc32eaea1a883692338594b29135e25e15aff8bf61d739a868c03c56612",
+      "records": 1,
+      "detail": null
+    },
+    "hf-stabilityai-stable-audio-open-1.0": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:41Z",
+      "final_url": "https://huggingface.co/api/models/stabilityai/stable-audio-open-1.0/revision/f21265c1e2710b3bd2386596943f0007f55f802e",
+      "http_status": 200,
+      "sha256": "61632939b3b26c6966f3bfbf99d2077ae2d2c15659aa47ae43507954085f97c7",
+      "records": 1,
+      "detail": null
+    },
+    "hf-wan-ai-wan2.1-t2v-1.3b": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:40Z",
+      "final_url": "https://huggingface.co/api/models/Wan-AI/Wan2.1-T2V-1.3B/revision/37ec512624d61f7aa208f7ea8140a131f93afc9a",
+      "http_status": 200,
+      "sha256": "0d6e8fb7947e3033d01901e0aa6c2f788aee7681e9d7ab445e8de44f394ef41f",
+      "records": 1,
+      "detail": null
+    },
+    "modelsdev-catalog": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:48Z",
+      "final_url": "https://models.dev/models.json?type=all",
+      "http_status": 200,
+      "sha256": "6772758f845239e95649d8e5ae4bcd9cf7acae9b98e240393eeb4d7b5a6b884c",
+      "records": 685,
+      "detail": null
+    },
+    "openai-api-probe": {
+      "status": "http_error",
+      "fetched_at": "2026-12-01T22:29:52Z",
+      "final_url": "https://api.openai.com/v1/models",
+      "http_status": 401,
+      "sha256": null,
+      "records": null,
+      "detail": "401 Unauthorized"
+    },
+    "openai-launch": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:51Z",
+      "final_url": "https://openai.com/index/gpt-4-1/",
+      "http_status": 200,
+      "sha256": "69a2337c625e6d7c77afdd5bed0b43bb14a101ce45732090d27c2307dde900ea",
+      "records": 4,
+      "detail": null
+    },
+    "openrouter-page": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:48Z",
+      "final_url": "https://openrouter.ai/api/v1/models?limit=50",
+      "http_status": 200,
+      "sha256": "720acdfe4252efe33aaf954d6d8d6d9be009cde636d84c391936be73236c52ff",
+      "records": 50,
+      "detail": null
+    },
+    "prithvi-processor": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:44Z",
+      "final_url": "https://huggingface.co/ibm-nasa-geospatial/Prithvi-EO-2.0-300M/raw/9eb1b1102806593963daa333bcc491b1c6f8562f/config.json",
+      "http_status": 200,
+      "sha256": "748bc314d9b0653b00e3a2eaf14b69b4c27a295d73eb0b85112fe21bd2c36aa8",
+      "records": 1,
+      "detail": null
+    },
+    "qwen-card": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:45Z",
+      "final_url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/README.md",
+      "http_status": 200,
+      "sha256": "0f36caaff9c2516411a7738db384606263ba653c1e63e61d72f511606164d5a6",
+      "records": 2,
+      "detail": null
+    },
+    "qwen-card-mirror": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:45Z",
+      "final_url": "https://www.modelscope.cn/models/Qwen/Qwen3-8B/resolve/master/README.md",
+      "http_status": 200,
+      "sha256": "0f36caaff9c2516411a7738db384606263ba653c1e63e61d72f511606164d5a6",
+      "records": 2,
+      "detail": null
+    },
+    "qwen-config": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:42Z",
+      "final_url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/config.json",
+      "http_status": 200,
+      "sha256": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+      "records": 1,
+      "detail": null
+    },
+    "qwen-generation": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:43Z",
+      "final_url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/generation_config.json",
+      "http_status": 200,
+      "sha256": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+      "records": 1,
+      "detail": null
+    },
+    "qwen-launch": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:50Z",
+      "final_url": "https://qwenlm.github.io/blog/qwen3/",
+      "http_status": 200,
+      "sha256": "e94e989ce505fe3f83bf891f70a7e00d1ae3e7b560dd99fdd0d6249d933d6ace",
+      "records": 2,
+      "detail": null
+    },
+    "qwen-modelscope": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:46Z",
+      "final_url": "https://modelscope.cn/api/v1/models/Qwen/Qwen3-8B",
+      "http_status": 200,
+      "sha256": "3d733cc56a799576b6309a09bfcedab70faf51f92640f10795d8cf41caa307d9",
+      "records": 1,
+      "detail": null
+    },
+    "qwen-weight-index": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:44Z",
+      "final_url": "https://huggingface.co/Qwen/Qwen3-8B/raw/b968826d9c46dd6066d109eabc6255188de91218/model.safetensors.index.json",
+      "http_status": 200,
+      "sha256": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+      "records": 1,
+      "detail": null
+    },
+    "vercel-catalog": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:49Z",
+      "final_url": "https://ai-gateway.vercel.sh/v1/models",
+      "http_status": 200,
+      "sha256": "d8a11f31239d31bf998347ffc1110a7dcb771e00a75e1e1493c03aef2dca6a9b",
+      "records": 520,
+      "detail": null
+    },
+    "whisper-processor": {
+      "status": "ok",
+      "fetched_at": "2026-12-01T22:29:44Z",
+      "final_url": "https://huggingface.co/openai/whisper-large-v3/raw/06f233fe06e710322aca913c1bc4249a0d71fce1/preprocessor_config.json",
+      "http_status": 200,
+      "sha256": "7ccc62c6f2765af1f3b46c00c9b5894426835a05021c8b9c01eecb6dfb542711",
+      "records": 1,
+      "detail": null
+    }
+  }
+}

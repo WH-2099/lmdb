@@ -63,12 +63,11 @@ Hugging Face 与 ModelScope 上的 Qwen3-8B 模型卡字节相同，两个入口
 
 建库核对了 20 项预期归属和 11 项禁止归属。
 将 SQLite 单独复制到空目录后，完整性、外键和表列说明均通过检查，并可用示例 SQL 查型号、反查原文、读取字段词典。
-两版读者和两版目录交叉运行 23 个判例，92 项结果均符合预期。
-两个读者也都能识别不支持的格式主版本。
+字段测试覆盖 23 个判例，分别核对原词尚未登记和补充映射后的读取结果。[字段判例](../tests/fixtures/field_readings.tsv)
 跨批次查询在相同副本上返回零项，在有意改变早期样本的副本上分别检出了新增路径、已有路径改型和新增原词。
 
-采集清单与原件保存在维护端的 `work/batches/phase1/`。
-使用本次配置从这些原件重建，文件 SHA-256 与上表一致。
+本批的[采集清单](../research/2026-12-02/batch.json)和[SQLite 目录](../research/2026-12-02/catalog.sqlite)随分支保存。
+维护者按[开发交接](handoff.md#恢复采集原件)将原件恢复到 `work/batches/phase1/` 后，可用本次配置离线重建并核对上表的 SHA-256。
 
 ```sh
 target/debug/model-catalog build --batch work/batches/phase1 --registry config/registry.json --output work/catalog.sqlite

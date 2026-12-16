@@ -5,6 +5,7 @@ LMDB 从作者仓库、型号目录和发布文章采集模型元数据，生成
 同一段文字可以描述多款型号，同一型号也可以有多条来源各异的声明。
 每条声明都记录原文位置、对应主体和绑定理由，来自 JSON、表格和正文的材料共用这套规则。
 首批实测了跨厂商字段、型号归属和离线重建。[采集记录](docs/first-batch.md)
+换机接手时可直接查询随分支保存的首批 SQLite，再从型号错绑和目录身份失配开始修复。[开发交接](docs/handoff.md) · [修复计划](docs/repair-plan.md)
 
 ## 采集和交付
 
@@ -69,9 +70,8 @@ SQL
 
 ## 下游读取
 
-先读取单行 `catalog_meta.format_major`。
-首版支持格式主版本 1，同一主版本可以增加字段、词条及可选列。
-旧读者显式选择所需列，新读者可用 `pragma_table_xinfo` 探测旧文件中的可选列。
+SQLite 的 `catalog_meta.format_major` 和采集清单的 `version` 均为 `1`。
+查询按名称选择所需列，用 `field_code` 和词条代码识别属性及枚举值。
 表、视图和公开列的说明随 `table_doc`、`column_doc` 交付。
 
 | 需要回答的问题 | 从哪里读 |
@@ -99,4 +99,4 @@ cargo test --locked
 ```
 
 集成测试通过本地 HTTP 服务运行真实采集器、建库工具和下游读者。
-[兼容性判例](tests/fixtures/compatibility.tsv) 和[首版下游查询](tests/fixtures/reader_v1.sql) 固定了新旧目录互读的基准。
+23 个字段判例用同一套读者检查原始映射和补充映射后的结果，覆盖陌生取值、部分可读的集合和带依据的默认值。[字段判例](tests/fixtures/field_readings.tsv)

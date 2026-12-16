@@ -1,0 +1,18 @@
+repo_id	revision	observed_at_utc	pipeline_tag	library_name	config.model_type	cardData.license	has_cardData.language	has_safetensors.total	has_siblings	response_sha256
+Qwen/Qwen3-8B	b968826d9c46dd6066d109eabc6255188de91218	2026-11-30T04:27:15+00:00	text-generation	transformers	qwen3	apache-2.0	0	1	1	278db2973819bf75ee1e51675c9595d793de07d5bb660c3c10d21bc609a3680d
+deepseek-ai/DeepSeek-V3.2	a7e62ac04ecb2c0a54d736dc46601c5606cf10a6	2026-11-30T04:27:15+00:00	text-generation	transformers	deepseek_v32	mit	0	1	1	de698f770601482789bd52c145b3904425b75784b0102497842faf883d5c8ef8
+BAAI/bge-m3	5617a9f61b028005a4858fdac845db406aefb181	2026-11-30T04:27:15+00:00	sentence-similarity	sentence-transformers	xlm-roberta	mit	0	0	1	92f5a4e81245ce873851796aa13ecd92e1fb3ee99e9ddc7c2f4edc097683899d
+BAAI/bge-reranker-v2-m3	953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e	2026-11-30T04:27:16+00:00	text-classification	sentence-transformers	xlm-roberta	apache-2.0	1	1	1	874996e83bd43e3a4d980d6fc93c9d338f5bdc43ae5f462c286580bc6d2fb3bc
+google/siglip2-base-patch16-224	75de2d55ec2d0b4efc50b3e9ad70dba96a7b2fa2	2026-11-30T04:27:16+00:00	zero-shot-image-classification	transformers	siglip	apache-2.0	0	1	1	5b5db4a6fb0dec8b25b8405c05c2c7d26587474bb3ee286c107c1718f96b97c8
+microsoft/Florence-2-base	5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac	2026-11-30T04:27:16+00:00	image-text-to-text	transformers	florence2	mit	0	1	1	7cb1367be1d22c4175853124e093e8a22d912a0a01eea270c8ad4926ab745877
+facebook/sam2.1-hiera-base-plus	b7320756a13354e7530a63935656d35b2f91a290	2026-11-30T04:27:17+00:00	mask-generation	transformers	sam2_video	apache-2.0	0	1	1	36a2653a9d80c3f3242ba9463bd46ff355bfab57512a7bad66e008df5d537551
+black-forest-labs/FLUX.1-schnell	169573f54945f633efbe126a40a5676b4228363c	2026-11-30T04:27:18+00:00	text-to-image	diffusers		apache-2.0	1	1	1	d2f7ba0f0b77a3e4d5b33205c8ffb22d593c88fa8ff0fcdb0804896e7630bf60
+Wan-AI/Wan2.1-T2V-1.3B	37ec512624d61f7aa208f7ea8140a131f93afc9a	2026-11-30T04:27:18+00:00	text-to-video	diffusers	t2v	apache-2.0	1	1	1	c1c5be54a4db8a272794455de0d66e20d31eadc4e2d9a2be1b23e97a83975a71
+openai/whisper-large-v3	06f233fe06e710322aca913c1bc4249a0d71fce1	2026-11-30T04:27:19+00:00	automatic-speech-recognition	transformers	whisper	apache-2.0	1	1	1	a34d2d10a5b6c99ec649d3e6129c3d2d42e28a854bc8f49d64f6d7273fe037b9
+facebook/musicgen-small	4c8334b02c6ec4e8664a91979669a501ec497792	2026-11-30T04:27:19+00:00	text-to-audio	transformers	musicgen	cc-by-nc-4.0	0	1	1	0f399cc18bf3f31db527fcd9f20898162130143b5fc3c2204dd2f52f5a35737c
+stabilityai/stable-audio-open-1.0	f21265c1e2710b3bd2386596943f0007f55f802e	2026-11-30T04:27:21+00:00	text-to-audio	stable-audio-tools		other	1	1	1	f490c7ab3ed2a28eb3559e56d1bb950f61f6b8dcadfbc698ff865ec843ddf8e7
+physical-intelligence/fast	ec4d7aa71691cac0b8bed6942be45684db2110f4	2026-11-30T04:27:21+00:00	robotics	transformers		apache-2.0	0	0	1	c2ceee99520f060d68050cbd2091c99290aa6658f61bd8b11ad8c59b91bc6876
+amazon/chronos-2	29ec3766d36d6f73f0696f85560a422f50e8498c	2026-11-30T04:27:20+00:00	time-series-forecasting	chronos-forecasting	t5	apache-2.0	0	1	1	adaad30b3394bc688b18dcde8a0ab4ace783cf54378822972925d08a7f6ea65d
+openvla/openvla-7b	47a0ec7fc4ec123775a391911046cf33cf9ed83f	2026-11-30T04:27:23+00:00	robotics	transformers	openvla	mit	1	1	1	efd046c4f6de9a8d6493ba906188d6bceea0ae73b0648dd192a5124a5198d517
+PaddlePaddle/PaddleOCR-VL	dae2996584399c9fb7eabfeecf8acd2c7cae95b7	2026-11-30T04:27:22+00:00	image-text-to-text	PaddleOCR	paddleocr_vl	apache-2.0	1	1	1	e778e9b3d1c6a194da29076fa47ea09a8bbded7cfef4dd76cd4b15d6cebadb3e
+ibm-nasa-geospatial/Prithvi-EO-2.0-300M	9eb1b1102806593963daa333bcc491b1c6f8562f	2026-11-30T04:29:12+00:00		terratorch		apache-2.0	0	0	1	21e1a366ee17216a2edacd532dc317d427a59e2a2cdaada8f7dec163deffdd39
